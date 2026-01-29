@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biodata Diri </title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background:radial-gradient(circle at top,#1f2937,#020617);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  color:#e5e7eb;
+}
+
+.card{
+  width:100%;
+  max-width:380px;
+  background:rgba(15,23,42,.85);
+  backdrop-filter:blur(12px);
+  border-radius:22px;
+  box-shadow:0 0 40px rgba(56,189,248,.15);
+  overflow:hidden;
+  animation:floatIn 1.2s ease;
+}
+
+.header{
+  padding:35px 20px;
+  text-align:center;
+  background:linear-gradient(135deg,#0ea5e9,#6366f1);
+}
+
+.header img{
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  border:4px solid rgba(255,255,255,.8);
+  object-fit:cover;
+  margin-bottom:10px;
+  box-shadow:0 0 25px rgba(255,255,255,.4);
+  animation:pulse 3s infinite;
+}
+
+.header h1{
+  font-size:22px;
+}
+
+.header p{
+  font-size:14px;
+  opacity:.9;
+}
+
+.content{
+  padding:25px;
+  animation:fadeUp 1.5s ease;
+}
+
+.section-title{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin-bottom:10px;
+  color:#93c5fd;
+  font-size:15px;
+}
+
+.section-title svg{
+  width:18px;
+  height:18px;
+  stroke:#93c5fd;
+}
+
+ul{
+  list-style:none;
+  margin-bottom:18px;
+}
+
+ul li{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-size:14px;
+  margin-bottom:8px;
+  opacity:.9;
+}
+
+ul li svg{
+  width:16px;
+  height:16px;
+  stroke:#38bdf8;
+}
+
+.skill{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+
+.skill span{
+  display:flex;
+  align-items:center;
+  gap:6px;
+  padding:6px 14px;
+  font-size:12px;
+  border-radius:20px;
+  background:linear-gradient(135deg,#0ea5e9,#6366f1);
+  box-shadow:0 0 12px rgba(99,102,241,.6);
+  transition:.3s;
+}
+
+.skill span svg{
+  width:14px;
+  height:14px;
+  stroke:white;
+}
+
+.skill span:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 20px rgba(56,189,248,.9);
+}
+
+.quote{
+  margin-top:20px;
+  text-align:center;
+  font-size:13px;
+  font-style:italic;
+  opacity:.8;
+}
+
+/* ANIMATIONS */
+@keyframes floatIn{
+  from{opacity:0;transform:translateY(40px) scale(.9);}
+  to{opacity:1;transform:translateY(0) scale(1);}
+}
+
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(20px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+@keyframes pulse{
+  0%,100%{box-shadow:0 0 20px rgba(255,255,255,.4);}
+  50%{box-shadow:0 0 40px rgba(255,255,255,.8);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <div class="header">
+    <img src="apa.jpg" alt="Foto Profil">
+    <h1>Axelle Darrell Manurung</h1>
+    <p>Siswa SMA • Teknik Informatika</p>
+  </div>
+
+  <div class="content">
+
+    <div class="section-title">
+      <!-- user icon -->
+      <svg fill="none" viewBox="0 0 24 24" stroke-width="2">
+        <path d="M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+        <path d="M4 21a8 8 0 0116 0"/>
+      </svg>
+      <span>Biodata</span>
+    </div>
+
+    <ul>
+      <li>
+        <svg fill="none" viewBox="0 0 24 24" stroke-width="2">
+          <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4z"/>
+        </svg>
+        Nama: Axelle Darrell Manurung
+      </li>
+      <li>
+        <svg fill="none" viewBox="0 0 24 24" stroke-width="2">
+          <path d="M4 5h16v14H4z"/>
+        </svg>
+        Kelas: XI - 5
+      </li>
+      <li>
+        <svg fill="none" viewBox="0 0 24 24" stroke-width="2">
+          <path d="M3 10h18"/>
+          <path d="M7 21V3"/>
+        </svg>
+        Sekolah: Budi Murni 1
+      </li>
+      <li>
+        <svg fill="none" viewBox="0 0 24 24" stroke-width="2">
+          <path d="M5 12h14"/>
+        </svg>
+        Hobi: Basket, Musik
+      </li>
+      <li>
+        <svg fill="none" viewBox="0 0 24 24" stroke-width="2">
+          <path d="M12 2l7 7-7 7-7-7z"/>
+        </svg>
+        Cita-cita: Cyber Security
+      </li>
+    </ul>
+
+    <div class="section-title">
+      <!-- lightning icon -->
+      <svg fill="none" viewBox="0 0 24 24" stroke-width="2">
+        <path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/>
+      </svg>
+      <span>Skill</span>
+    </div>
+
+    <div class="skill">
+      <span>
+        <svg fill="none" viewBox="0 0 24 24" stroke-width="2"><path d="M16 18l6-6-6-6"/></svg>
+        HTML
+      </span>
+      <span>
+        <svg fill="none" viewBox="0 0 24 24" stroke-width="2"><path d="M4 4h16v16H4z"/></svg>
+        CSS
+      </span>
+      <span>
+        <svg fill="none" viewBox="0 0 24 24" stroke-width="2"><path d="M12 2v20"/></svg>
+        Editing
+      </span>
+      <span>
+        <svg fill="none" viewBox="0 0 24 24" stroke-width="2"><circle cx="12" cy="12" r="9"/></svg>
+        Desain
+      </span>
+      <span>
+        <svg fill="none" viewBox="0 0 24 24" stroke-width="2"><path d="M12 6v12"/></svg>
+        basket
+      </span>
+    </div>
+
+    <div class="quote">
+      "Diam bukan berarti kalah, fokus adalah senjata."
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
